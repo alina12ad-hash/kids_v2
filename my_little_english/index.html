@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff7e9">
+<meta name="description" content="MY LITTLE ENGLISH — игровое изучение английских слов для детей">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>MY LITTLE ENGLISH</title>
+<style>
+:root{--ink:#3d4038;--muted:#77786e;--cream:#fff8ed;--paper:#fff;--green:#5da66e;--green2:#e3f3e3;--blue:#e4f1ff;--yellow:#ffe8ad;--pink:#fbe4ed;--line:#eee7dc;--shadow:0 8px 26px #5b4b3010}
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}button{font:inherit;cursor:pointer;border:0}button:focus-visible{outline:3px solid #5b9bd5;outline-offset:3px}.app{max-width:520px;min-height:100vh;margin:auto;background:var(--cream);padding:18px 16px 94px;position:relative}.top{display:flex;justify-content:space-between;align-items:center;margin:4px 2px 20px}.brand{font-size:14px;font-weight:900;letter-spacing:1.2px}.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:12px;font-weight:700}.hero{background:linear-gradient(135deg,#fff0c9,#fff8ed);padding:22px;border-radius:26px;box-shadow:var(--shadow);margin-bottom:20px}.eyebrow{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#8b795f;font-weight:800}.h1{font-size:29px;line-height:1.1;margin:8px 0}.sub{color:var(--muted);font-size:14px;line-height:1.45}.primary{background:#ffc65b;color:#563d1e;border-radius:15px;padding:13px 18px;font-weight:900;box-shadow:0 4px 0 #e7a83b}.secondary{background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:14px;padding:11px 14px;font-weight:750}.section-title{font-size:18px;font-weight:900;margin:22px 2px 12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.topic{border-radius:20px;padding:12px;text-align:left;min-height:142px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);border:1px solid #ffffffaa}.topic .emoji{font-size:38px}.topic strong{font-size:16px}.topic small{color:#6e6c62}.status{font-size:10px;font-weight:800;background:#ffffffb8;padding:5px 8px;border-radius:99px;align-self:flex-start}.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:16px;box-shadow:var(--shadow)}.progress{height:8px;background:#eee9df;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:#70b77d;border-radius:99px}.word-art{display:flex;align-items:center;justify-content:center;height:230px;padding:8px 0 12px}.word-art img{height:100%;max-width:100%;object-fit:contain;border-radius:22px;filter:drop-shadow(0 8px 8px #5b4b3020)}.choice .animal-img{display:block;width:100%;height:96px;object-fit:contain;margin:0 auto 6px;border-radius:12px}.word-en{text-align:center;font-size:32px;font-weight:950;margin:4px}.word-ru{text-align:center;font-size:23px;font-weight:750;color:#68765d;margin:0 0 14px}.listen{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--green2);color:#3f754b;border-radius:99px;padding:13px 18px;font-weight:850;margin:0 auto 10px}.muted{text-align:center;color:var(--muted);font-size:12px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);display:flex;justify-content:space-around;background:#fff;border-top:1px solid var(--line);padding:10px 4px calc(10px + env(safe-area-inset-bottom));z-index:5}.nav{background:transparent;color:#777;font-size:11px;font-weight:800;display:flex;flex-direction:column;align-items:center;gap:3px;padding:4px 10px}.nav span{font-size:20px}.nav.active{color:#4f965f}.hidden{display:none!important}.choice{background:#fff;border:2px solid var(--line);border-radius:18px;padding:12px;text-align:center;font-weight:800;min-height:110px;display:flex;align-items:center;justify-content:center}.choice:disabled{opacity:.55;cursor:default}.choice .emoji{font-size:34px;display:block;margin-bottom:4px}.choice.correct{border-color:#67ad75;background:#e8f6e8}.choice.wrong{border-color:#e7a1a1;background:#fff0f0}.feedback{padding:12px;border-radius:14px;background:#e8f6e8;color:#397248;font-weight:800;text-align:center;margin:12px 0}.starline{font-size:36px;letter-spacing:5px;text-align:center;margin:12px}.listrow{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.small{font-size:12px;color:var(--muted)}.agebtn{padding:20px;border-radius:20px;text-align:center;font-weight:900;font-size:18px}.agebtn small{display:block;font-size:12px;font-weight:600;margin-top:7px}.parentbox{background:#f1edff;border-radius:18px;padding:14px}.tag{font-size:10px;padding:4px 7px;border-radius:99px;background:#f2eee5;color:#766d5d;font-weight:800}.topic-ico{object-fit:cover;object-position:center 25%;border-radius:16px;flex:none;background:#fff8}.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:12px;font-weight:700;background:#e8f6e8;color:#397248;border-radius:99px;padding:6px 10px}.seg{display:flex;gap:8px}.seg button{flex:1;padding:12px;border-radius:14px;background:#fff;border:2px solid var(--line);font-weight:800;color:var(--ink)}.seg button.on{border-color:#67ad75;background:#e8f6e8;color:#2f6a3c}.lbl{display:block;font-weight:800;font-size:14px;margin-bottom:8px}.inp{width:100%;padding:14px;border-radius:14px;border:2px solid var(--line);background:#fff;font:inherit;font-size:17px;color:var(--ink)}.inp:focus{outline:3px solid #5b9bd5;outline-offset:2px}.sel{width:100%;padding:12px;border-radius:14px;border:2px solid var(--line);background:#fff;font:inherit;color:var(--ink)}.danger{background:#e86a6a;color:#fff;border-radius:14px;padding:11px 14px;font-weight:800}.row>.secondary{flex:0 0 auto}
+@media(min-width:600px){body{padding:18px 0}.app{border-radius:28px;min-height:calc(100vh - 36px);box-shadow:0 15px 50px #00000012}.bottom{bottom:18px;border-radius:0 0 28px 28px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><div class="brand">MY LITTLE ENGLISH</div><div class="pill" id="starCount">⭐ 0</div></header>
+<main id="screen"></main>
+<nav class="bottom" id="nav">
+<button class="nav active" data-page="home"><span>🏠</span>Главная</button>
+<button class="nav" data-page="topics"><span>📚</span>Темы</button>
+<button class="nav" data-page="games"><span>🎮</span>Игры</button>
+<button class="nav" data-page="rewards"><span>🏆</span>Награды</button>
+<button class="nav" data-page="parents"><span>👨‍👩‍👧</span>Родителям</button>
+</nav>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const topics=[
+ {id:"animals",name:"Animals",ru:"Животные",emoji:"🐾",color:"#dff1df",words:[["Cat","Кошка","🐱"],["Dog","Собака","🐶"],["Bear","Медведь","🐻"],["Rabbit","Кролик","🐰"],["Lion","Лев","🦁"],["Elephant","Слон","🐘"],["Fox","Лиса","🦊"],["Monkey","Обезьяна","🐵"]]},
+ {id:"fruits",name:"Fruits & Berries",ru:"Фрукты и ягоды",emoji:"🍓",color:"#fff0c9",words:[["Apple","Яблоко","🍎"],["Banana","Банан","🍌"],["Orange","Апельсин","🍊"],["Pear","Груша","🍐"],["Strawberry","Клубника","🍓"],["Grapes","Виноград","🍇"],["Cherry","Вишня","🍒"],["Watermelon","Арбуз","🍉"]]},
+ {id:"vegetables",name:"Vegetables",ru:"Овощи",emoji:"🥕",color:"#e5f0ff",words:[["Carrot","Морковь","🥕"],["Tomato","Помидор","🍅"],["Cucumber","Огурец","🥒"],["Potato","Картофель","🥔"],["Onion","Лук","🧅"],["Pepper","Перец","🫑"],["Corn","Кукуруза","🌽"],["Broccoli","Брокколи","🥦"]]},
+ {id:"toys",name:"Toys",ru:"Игрушки",emoji:"🧸",color:"#fbe4ed",words:[["Ball","Мяч","⚽"],["Doll","Кукла","🪆"],["Teddy bear","Плюшевый мишка","🧸"],["Car","Машинка","🚗"],["Blocks","Кубики","🧱"],["Kite","Воздушный змей","🪁"],["Train","Поезд","🚂"],["Puzzle","Пазл","🧩"]]},
+ {id:"family",name:"Family",ru:"Семья",emoji:"🏡",color:"#f1eaff",words:[["Mother","Мама","👩"],["Father","Папа","👨"],["Sister","Сестра","👧"],["Brother","Брат","👦"],["Baby","Малыш","👶"],["Grandmother","Бабушка","👵"],["Grandfather","Дедушка","👴"],["Family","Семья","👨‍👩‍👧‍👦"]]},
+ {id:"home",name:"My Home",ru:"Мой дом",emoji:"🏠",color:"#e5f3f4",words:[["House","Дом","🏠"],["Room","Комната","🛋️"],["Kitchen","Кухня","🍳"],["Bed","Кровать","🛏️"],["Table","Стол","🍽️"],["Chair","Стул","🪑"],["Window","Окно","🪟"],["Door","Дверь","🚪"]]},
+ {id:"colors",name:"Colors",ru:"Цвета",emoji:"🎨",color:"#fff0d9",words:[["Red","Красный","🔴"],["Blue","Синий","🔵"],["Yellow","Жёлтый","🟡"],["Green","Зелёный","🟢"],["Orange","Оранжевый","🟠"],["Purple","Фиолетовый","🟣"],["Pink","Розовый","🩷"],["Black","Чёрный","⚫"]]},
+ {id:"numbers",name:"Numbers",ru:"Числа",emoji:"🔢",color:"#e7eaff",words:[["One","Один","1️⃣"],["Two","Два","2️⃣"],["Three","Три","3️⃣"],["Four","Четыре","4️⃣"],["Five","Пять","5️⃣"],["Six","Шесть","6️⃣"],["Seven","Семь","7️⃣"],["Eight","Восемь","8️⃣"]]}
+];
+/* Слово = объект с уникальным ключом "тема:Word": одинаковые английские слова в разных темах (Orange) не путаются. */
+topics.forEach(t=>{t.words=t.words.map(w=>({en:w[0],ru:w[1],emoji:w[2],topic:t.id,key:t.id+":"+w[0]}))});
+const allWords=topics.flatMap(t=>t.words);
+const wordByKey=Object.fromEntries(allWords.map(w=>[w.key,w]));
+const AGES=["3-5","6-10"];
+const ageLabel=a=>a==="3-5"?"3–5":"6–10";
+function topic(id){return topics.find(t=>t.id===id)}
+/* Иконки тем — картинки (эмодзи на части устройств не отображаются). */
+const TOPIC_ICON={animals:"animals/cat",fruits:"fruits/strawberry",vegetables:"vegetables/carrot",toys:"toys/teddy-bear",family:"family/family",home:"home/house",colors:"topics/colors",numbers:"topics/numbers"};
+function topicIcon(t,size=64){return `<img class="topic-ico" style="width:${size}px;height:${size}px" src="assets/${TOPIC_ICON[t.id]}.webp" alt="">`}
+
+/* ---------- Сохранение ---------- */
+let storageOk=true;
+const STORE_KEY="mle-state";
+const defaultSettings=()=>({enVoice:"",ruVoice:"",ruOn:true});
+function freshState(){return{v:2,name:"",years:null,age:null,stars:0,sessions:0,learned:{},review:[],history:[],activeTopic:"animals",settings:defaultSettings()}}
+function loadState(){
+ const s=freshState();let text=null,raw=null;
+ try{text=localStorage.getItem(STORE_KEY)}catch(e){storageOk=false}
+ if(!text)return s;
+ try{raw=JSON.parse(text)}catch(e){raw=null}
+ if(!raw||typeof raw!=="object")return s;
+ if(AGES.includes(raw.age))s.age=raw.age;
+ if(Number.isFinite(raw.stars)&&raw.stars>0)s.stars=Math.floor(raw.stars);
+ if(raw.learned&&typeof raw.learned==="object")topics.forEach(t=>{const names=Array.isArray(raw.learned[t.id])?raw.learned[t.id]:[];const ok=t.words.map(w=>w.en).filter(n=>names.includes(n));if(ok.length)s.learned[t.id]=ok});
+ if(Array.isArray(raw.review)){const keys=raw.review.map(r=>wordByKey[r]?r:(allWords.find(w=>w.en===r)||{}).key).filter(Boolean);s.review=[...new Set(keys)]}
+ if(Array.isArray(raw.history))s.history=raw.history.filter(h=>h&&typeof h==="object").slice(0,50).map(h=>({topic:String(h.topic||""),mode:String(h.mode||""),date:String(h.date||""),stars:Math.max(0,Math.min(3,Number(h.stars)||0)),correct:Number.isFinite(h.correct)?h.correct:null,total:Number.isFinite(h.total)?h.total:null}));
+ s.sessions=Number.isFinite(raw.sessions)?raw.sessions:s.history.length;
+ if(topic(raw.activeTopic))s.activeTopic=raw.activeTopic;
+ if(raw.settings&&typeof raw.settings==="object"){const r=raw.settings;s.settings={enVoice:String(r.enVoice||""),ruVoice:String(r.ruVoice||""),ruOn:r.ruMode?r.ruMode!=="off":r.ruOn!==false}}
+ if(typeof raw.name==="string")s.name=raw.name.trim().slice(0,20);
+ if(Number.isFinite(raw.years)&&raw.years>=3&&raw.years<=10)s.years=Math.floor(raw.years);
+ return s;
+}
+let state=loadState();
+function updateStars(){$("#starCount").textContent="⭐ "+state.stars}
+function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(state));storageOk=true}catch(e){storageOk=false}updateStars()}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+/* ---------- Прогресс ---------- */
+const learnedList=id=>state.learned[id]||[];
+const isLearned=w=>learnedList(w.topic).includes(w.en);
+const topicDone=t=>learnedList(t.id).length>=t.words.length;
+const lessonSize=()=>state.age==="3-5"?5:8;
+const quizSize=()=>state.age==="3-5"?3:5;
+const choiceCount=()=>state.age==="3-5"?3:4;
+
+let page="home",topicId="animals",wordIndex=0,lessonWords=[],reviewMode=false,confirmReset=false;
+let quizMode="visual",quizItems=[],quizIndex=0,quizCorrect=0,quizWrong=[],quizAnswered=false,qMistake=false,quizChoices=[],lastResult=null;
+
+function setPage(p){page=p;confirmReset=false;render()}
+function wordImage(w){return `assets/${w.topic}/${w.en.toLowerCase().replace(/ /g,"-")}.webp`}
+function wordPicture(w,cls=""){return `<img class="${cls}" src="${wordImage(w)}" alt="${esc(w.ru)}" data-e="${esc(w.emoji)}" onerror="const s=document.createElement('span');s.className='emoji';s.textContent=this.dataset.e;this.replaceWith(s)">`}
+
+function render(scroll=true){
+ const root=$("#screen");updateStars();
+ if(!state.age||!state.name){$("#nav").classList.add("hidden");root.innerHTML=welcomeHTML();return}
+ $("#nav").classList.remove("hidden");
+ const views={home:homeHTML,topics:topicsHTML,lesson:lessonHTML,games:gamesHTML,quiz:quizHTML,result:resultHTML,rewards:rewardsHTML,parents:parentsHTML};
+ root.innerHTML=(views[page]||homeHTML)();
+ const navPage={lesson:"topics",quiz:"games",result:"games"}[page]||page;
+ document.querySelectorAll(".nav").forEach(b=>b.classList.toggle("active",b.dataset.page===navPage));
+ if(scroll)window.scrollTo(0,0);
+}
+function welcomeHTML(){return `<section class="hero"><div class="eyebrow">Добро пожаловать</div><h1 class="h1">MY LITTLE ENGLISH</h1><p class="sub">Весёлое изучение английских слов для детей.</p></section><form class="card" novalidate onsubmit="return submitWelcome(event)"><label class="lbl" for="nm">Как зовут ребёнка?</label><input id="nm" class="inp" type="text" maxlength="20" autocomplete="off" placeholder="Например, Алина" value="${esc(state.name||"")}"><label class="lbl" for="ag" style="margin-top:14px">Сколько лет?</label><input id="ag" class="inp" type="number" inputmode="numeric" min="3" max="10" placeholder="От 3 до 10" value="${state.years||""}"><p class="small" id="werr" style="color:#a0522d;min-height:20px;margin:8px 0"></p><button class="primary" type="submit" style="width:100%">Начать ▶</button></form><p class="small" style="margin-top:14px">Имя хранится только на этом устройстве. Возраст и имя можно изменить в разделе «Родителям».</p>`}
+function submitWelcome(e){
+ e.preventDefault();
+ const name=$("#nm").value.trim().slice(0,20),years=parseInt($("#ag").value,10),err=$("#werr");
+ if(!name){err.textContent="Напишите имя ребёнка.";return false}
+ if(!Number.isFinite(years)||years<3||years>10){err.textContent="Приложение рассчитано на возраст от 3 до 10 лет.";return false}
+ state.name=name;state.years=years;state.age=years<=5?"3-5":"6-10";save();setPage("home");return false;
+}
+const hello=()=>state.name?`, ${esc(state.name)}`:""
+
+/* ---------- Главная и темы ---------- */
+function homeHTML(){const t=topic(state.activeTopic),done=topics.filter(topicDone).length;return `<section class="hero"><div class="eyebrow">Твоя маленькая школа английского</div><h1 class="h1">Привет${hello()}! 👋</h1><p class="sub">Выбирай тему, слушай слова и играй. Каждый урок — маленькая победа!</p><button class="primary" onclick="startLesson('${t.id}')">▶ Продолжить обучение</button></section>${state.review.length?`<section class="card" style="margin-bottom:14px;background:#e8f4ff"><div class="row"><div><strong>Повторим слова?</strong><p class="small" style="margin:5px 0 0">${state.review.length} слов ждут повторения</p></div><button class="primary" onclick="startReview()">Повторить</button></div></section>`:""}<div class="row"><h2 class="section-title" style="margin-top:4px">Мой прогресс</h2><span class="tag">${ageLabel(state.age)} лет</span></div><div class="card"><div class="row"><strong>${done} из ${topics.length} тем пройдено</strong><strong>⭐ ${state.stars}</strong></div><p class="small">Продолжай в своём темпе — все темы доступны.</p></div><h2 class="section-title">Выбери тему</h2>${topicCards(4)}`}
+function topicCards(limit=8){return `<div class="grid">${topics.slice(0,limit).map(t=>{const n=learnedList(t.id).length;return `<button class="topic" style="background:${t.color}" onclick="startLesson('${t.id}')"><span class="row">${topicIcon(t,64)}<span class="status">${topicDone(t)?"✓ Изучена":n?`${n}/${t.words.length}`:"Начать"}</span></span><strong>${t.name}</strong><small>${t.ru} · ${t.words.length} слов</small></button>`}).join("")}</div>`}
+function topicsHTML(){return `<div class="eyebrow">Каталог</div><h1 class="h1">Выбери тему!</h1><p class="sub">Все темы открыты — выбирай то, что интересно сегодня.</p>${topicCards(8)}<p class="small" style="margin-top:14px">Другие темы будут добавляться в следующих версиях.</p>`}
+
+/* ---------- Урок ---------- */
+/* В урок сначала попадают слова на повторение, затем ещё не выученные, затем выученные. */
+function pickLessonWords(t){
+ const rank=w=>state.review.includes(w.key)?0:isLearned(w)?2:1;
+ return t.words.map((w,i)=>({w,i})).sort((a,b)=>rank(a.w)-rank(b.w)||a.i-b.i).slice(0,lessonSize()).sort((a,b)=>a.i-b.i).map(x=>x.w);
+}
+function resetQuizState(){quizItems=[];quizIndex=0;quizCorrect=0;quizWrong=[];quizAnswered=false;qMistake=false;quizChoices=[];lastResult=null}
+function startLesson(id){reviewMode=false;topicId=id;state.activeTopic=id;save();wordIndex=0;resetQuizState();lessonWords=pickLessonWords(topic(id));setPage("lesson")}
+function startReview(){
+ const words=state.review.map(k=>wordByKey[k]).filter(Boolean);
+ state.review=words.map(w=>w.key);save();
+ if(!words.length){reviewMode=false;lessonWords=[];setPage("home");return}
+ reviewMode=true;lessonWords=words.slice(0,lessonSize());topicId=lessonWords[0].topic;wordIndex=0;resetQuizState();setPage("lesson");
+}
+function lessonHTML(){
+ if(!lessonWords.length)return topicsHTML();
+ const w=lessonWords[wordIndex],t=topic(w.topic),last=wordIndex===lessonWords.length-1;
+ return `<div class="row"><button class="secondary" onclick="setPage('topics')">← Темы</button><span class="tag">${reviewMode?"Повторение":t.name}</span></div><h2 class="section-title">${reviewMode?"Повторяем слова":"Изучаем слова"}</h2><div class="row small"><span>${wordIndex+1} из ${lessonWords.length}</span><span>${t.ru}</span></div><div class="progress" style="margin:8px 0 14px"><span style="width:${(wordIndex+1)/lessonWords.length*100}%"></span></div><section class="card"><div class="word-art">${wordPicture(w)}</div><div class="word-en">${esc(w.en)}</div><div class="word-ru">${esc(w.ru)}</div><button class="listen" onclick="speakWord(${wordIndex})">🔊 Послушать слово</button><p class="muted">Сначала английское слово, затем перевод</p></section><div class="row" style="margin-top:16px">${wordIndex>0?`<button class="secondary" onclick="wordIndex--;render()">← Назад</button>`:"<span></span>"}<button class="primary" onclick="nextWord()">${last?"Перейти к играм →":"Следующее слово →"}</button></div>`;
+}
+function canSpeak(){return"speechSynthesis"in window&&typeof SpeechSynthesisUtterance!=="undefined"}
+/* Озвучка — голоса браузера; голос можно выбрать в разделе «Родителям». */
+function voiceList(lang){return canSpeak()?speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().replace("_","-").startsWith(lang)):[]}
+function scoreVoice(v){const n=v.name.toLowerCase();let s=0;if(/natural|neural|online/.test(n))s+=5;if(/google/.test(n))s+=3;if(/samantha|karen|daniel|alex|milena|yuri|svetlana|irina|dmitry|aria|jenny|zira/.test(n))s+=2;if(v.localService===false)s+=1;if(/en[-_]us/i.test(v.lang))s+=1;return s}
+function sortedVoices(lang){return voiceList(lang).sort((a,b)=>scoreVoice(b)-scoreVoice(a))}
+function pickVoice(lang,saved){const l=sortedVoices(lang);return l.find(v=>v.name===saved)||l[0]||null}
+function speakBrowser(text,lang,voiceName,onend){
+ if(!canSpeak()){onend&&onend();return}
+ const u=new SpeechSynthesisUtterance(text),v=pickVoice(lang.slice(0,2),voiceName);
+ u.lang=lang;if(v){u.voice=v;u.lang=v.lang}u.rate=lang.startsWith("en")?0.8:0.9;
+ if(onend){u.onend=onend;u.onerror=onend}
+ speechSynthesis.speak(u);
+}
+function stopSpeech(){if(canSpeak())speechSynthesis.cancel()}
+function playEnglish(w,done){if(!canSpeak()){alert("Озвучивание не поддерживается этим браузером.");return}stopSpeech();speakBrowser(w.en,"en-US",state.settings.enVoice,done)}
+function playRussian(w){if(state.settings.ruOn)speakBrowser(w.ru,"ru-RU",state.settings.ruVoice)}
+function speakWord(i){const w=lessonWords[i];if(w)playEnglish(w,()=>playRussian(w))}
+function testVoice(){const w=wordByKey["animals:Cat"];playEnglish(w,()=>playRussian(w))}
+function nextWord(){if(wordIndex<lessonWords.length-1){wordIndex++;render()}else setPage("games")}
+
+/* ---------- Игры ---------- */
+function gamesHTML(){
+ if(!lessonWords.length)return `<div class="eyebrow">Игры</div><h1 class="h1">Поиграем? 🎮</h1><section class="card"><p class="sub">Сначала выбери тему и посмотри слова — потом можно играть.</p><button class="primary" onclick="setPage('topics')">Выбрать тему</button></section>`;
+ return `<div class="eyebrow">${reviewMode?"Повторение слов":topic(topicId).name}</div><h1 class="h1">Поиграем? 🎮</h1><p class="sub">Проверь, какие слова ты запомнил.</p><div class="card" style="margin-bottom:12px"><div style="font-size:40px">🖼️</div><h2>Найди картинку</h2><p class="sub">Прочитай слово и выбери правильную картинку.</p><button class="primary" onclick="startQuiz('visual')">Начать игру</button></div><div class="card"><div style="font-size:40px">🔊</div><h2>Послушай и выбери</h2><p class="sub">Послушай слово и найди подходящую картинку.</p><button class="primary" onclick="startQuiz('audio')">Начать игру</button></div><p class="small" style="margin-top:16px">После игры будет короткий итог и награда.</p>`;
+}
+/* В игру в первую очередь берутся слова, которые ещё не выучены или ждут повторения. */
+function pickQuizItems(){
+ const rank=w=>(state.review.includes(w.key)||!isLearned(w))?0:1;
+ return shuffle(shuffle(lessonWords).sort((a,b)=>rank(a)-rank(b)).slice(0,Math.min(quizSize(),lessonWords.length)));
+}
+function prepareQuestion(){
+ const w=quizItems[quizIndex],n=choiceCount()-1;
+ quizAnswered=false;qMistake=false;
+ const ok=x=>x.key!==w.key&&x.en!==w.en;
+ let d=shuffle(lessonWords.filter(x=>ok(x)&&x.topic===w.topic)).slice(0,n);
+ if(d.length<n)d=d.concat(shuffle(topic(w.topic).words.filter(x=>ok(x)&&!d.some(y=>y.key===x.key))).slice(0,n-d.length));
+ quizChoices=shuffle([w,...d]);
+}
+function startQuiz(mode){
+ if(!lessonWords.length){setPage("topics");return}
+ resetQuizState();quizMode=mode;quizItems=pickQuizItems();prepareQuestion();setPage("quiz");
+}
+function quizHTML(){
+ const w=quizItems[quizIndex];if(!w)return gamesHTML();
+ const audio=quizMode==="audio";
+ return `<div class="row"><span class="tag">Задание ${quizIndex+1} из ${quizItems.length}</span><span class="small">⭐ ${quizCorrect}</span></div><h1 class="h1" style="margin-top:18px">${audio?"Послушай и выбери":"Найди картинку"}</h1><section class="card"><p class="sub" style="text-align:center">${audio?"Нажми на динамик и выбери картинку к услышанному слову":"Найди картинку для слова:"}</p>${audio?`<button class="listen" onclick="speakQuiz()">🔊 Слушать</button>`:`<div class="word-en">${esc(w.en)}</div><div class="word-ru">${esc(w.ru)}</div>`}<div class="grid">${quizChoices.map((c,i)=>`<button class="choice" onclick="answerQuiz(${i},this)">${wordPicture(c,"animal-img")}</button>`).join("")}</div><div id="feedback" aria-live="polite"></div></section>`;
+}
+function speakQuiz(){const w=quizItems[quizIndex];if(w)playEnglish(w)}
+function answerQuiz(i,el){
+ if(quizAnswered)return;
+ const w=quizItems[quizIndex],c=quizChoices[i];if(!w||!c)return;
+ if(c.key===w.key){
+  quizAnswered=true;if(!qMistake)quizCorrect++;
+  el.classList.add("correct");
+  const last=quizIndex>=quizItems.length-1;
+  $("#feedback").innerHTML=`<div class="feedback">${qMistake?"Получилось! Молодец!":"Правильно! Отличная работа!"} 🌟<br><span style="font-weight:700">${esc(w.en)} — ${esc(w.ru)}</span></div><button class="primary" onclick="nextQuiz()">${last?"Закончить →":"Дальше →"}</button>`;
+ }else{
+  qMistake=true;if(!quizWrong.includes(w.key))quizWrong.push(w.key);
+  el.classList.add("wrong");el.disabled=true;
+  $("#feedback").innerHTML=`<div class="feedback" style="background:#fff3dc;color:#795b2d">Почти получилось! Попробуй ещё раз 😊</div>`;
+ }
+}
+function nextQuiz(){
+ if(!quizAnswered)return;
+ quizIndex++;
+ if(quizIndex>=quizItems.length){finishQuiz();setPage("result")}
+ else{prepareQuestion();render()}
+}
+/* Итог занятия записывается ровно один раз — при завершении игры. */
+function finishQuiz(){
+ const total=quizItems.length;
+ const stars=quizCorrect===total?3:quizCorrect>=Math.ceil(total/2)?2:1;
+ const ok=quizItems.filter(w=>!quizWrong.includes(w.key));
+ /* Выученными считаются все слова урока, на которых не ошибались в игре; в повторении — только отвеченные верно. */
+ const learnedNow=reviewMode?ok:lessonWords.filter(w=>!quizWrong.includes(w.key));
+ const t=reviewMode?null:topic(topicId),wasDone=t?topicDone(t):false;
+ let fresh=0;
+ learnedNow.forEach(w=>{const list=state.learned[w.topic]||(state.learned[w.topic]=[]);if(!list.includes(w.en)){list.push(w.en);fresh++}});
+ const okKeys=ok.map(w=>w.key);
+ state.review=[...new Set([...state.review.filter(k=>!okKeys.includes(k)),...quizWrong])];
+ state.stars+=stars;state.sessions++;
+ state.history.unshift({topic:reviewMode?"Повторение":topic(topicId).name,mode:quizMode,date:new Date().toLocaleDateString("ru-RU"),stars,correct:quizCorrect,total});
+ state.history=state.history.slice(0,50);
+ lastResult={stars,correct:quizCorrect,total,fresh,topicDone:!!t&&!wasDone&&topicDone(t)};
+ save();
+}
+function resultHTML(){
+ const r=lastResult;if(!r)return homeHTML();
+ return `<section class="hero" style="text-align:center"><div style="font-size:70px">🎉</div><div class="eyebrow">Урок завершён</div><h1 class="h1">Отличная работа${hello()}!</h1><p class="sub">Ты отлично потрудился. Продолжай учиться в своём темпе!</p><div class="starline">${"⭐".repeat(r.stars)}${"☆".repeat(3-r.stars)}</div><strong>${r.correct} из ${r.total} ответов с первой попытки</strong>${r.topicDone?'<p class="sub"><strong>Тема пройдена! 🏅</strong></p>':""}<p class="sub">Ошибки — это часть обучения. Мы ещё встретим эти слова!</p><button class="primary" onclick="setPage('topics')">Выбрать тему</button></section><button class="secondary" style="width:100%" onclick="setPage('games')">Сыграть в другую игру</button>`;
+}
+
+/* ---------- Награды ---------- */
+function rewardsHTML(){const done=topics.filter(topicDone);return `<div class="eyebrow">Мои достижения</div><h1 class="h1">Молодец${hello()}! 🏆</h1><section class="hero"><div class="starline">⭐ ${state.stars}</div><p class="sub" style="text-align:center">Всего заработано звёзд</p></section><h2 class="section-title">Пройденные темы</h2><div class="card">${done.length?done.map(t=>`<div class="listrow"><strong style="display:flex;align-items:center;gap:10px">${topicIcon(t,36)} ${t.name}</strong><span class="tag">✓ Изучена</span></div>`).join(""):"Пока нет завершённых тем. Начни первый урок!"}</div>`}
+
+/* ---------- Родительский раздел (без паролей и PIN-кодов) ---------- */
+function gameName(m){return m==="audio"?"Послушай и выбери":m==="visual"?"Найди картинку":""}
+function parentsHTML(){
+ const learnedTotal=allWords.filter(isLearned).length,doneTopics=topics.filter(topicDone).length;
+ const learnedBlocks=topics.filter(t=>learnedList(t.id).length).map(t=>`<div style="margin-bottom:14px"><div class="small" style="margin-bottom:6px"><strong style="display:inline-flex;align-items:center;gap:8px">${topicIcon(t,28)} ${t.name}</strong> · ${t.ru}</div><div class="chips">${t.words.filter(isLearned).map(w=>`<span class="chip">${esc(w.en)} — ${esc(w.ru)}</span>`).join("")}</div></div>`).join("");
+ return `<div class="eyebrow">Только для взрослых</div><h1 class="h1">Родителям</h1><div class="parentbox"><strong>Успехи ребёнка</strong><p class="small">Данные хранятся только на этом устройстве.</p>${storageOk?"":'<p class="small" style="color:#a0522d">Браузер не даёт сохранять данные — прогресс пропадёт после закрытия страницы.</p>'}<div class="grid"><div class="card"><div class="h1">⭐ ${state.stars}</div><div class="small">Заработано звёзд</div></div><div class="card"><div class="h1">${learnedTotal}<span class="small"> / ${allWords.length}</span></div><div class="small">Изучено слов</div></div><div class="card"><div class="h1">${state.sessions}</div><div class="small">Занятий</div></div><div class="card"><div class="h1">${doneTopics}<span class="small"> / ${topics.length}</span></div><div class="small">Пройдено тем</div></div></div></div>
+<h2 class="section-title">Прогресс по темам</h2><div class="card">${topics.map(t=>{const n=learnedList(t.id).length;return `<div style="margin-bottom:14px"><div class="row"><strong>${t.name}</strong><span class="small">${n}/${t.words.length}</span></div><div class="progress"><span style="width:${n/t.words.length*100}%"></span></div></div>`}).join("")}</div>
+<h2 class="section-title">Изученные слова</h2><div class="card">${learnedBlocks||"Пока нет изученных слов."}</div>
+<h2 class="section-title">Результаты занятий</h2><div class="card">${state.history.length?state.history.slice(0,15).map(h=>`<div class="listrow"><span><strong>${esc(h.topic)}</strong>${h.mode?` · ${gameName(h.mode)}`:""}<br><span class="small">${esc(h.date)}${h.correct!==null&&h.total!==null?` · ${h.correct} из ${h.total} с первой попытки`:""}</span></span><span>${"⭐".repeat(h.stars)}</span></div>`).join(""):"Занятий пока нет."}</div>
+<h2 class="section-title">Озвучка слов</h2><div class="card">${voiceHTML()}</div>
+<h2 class="section-title">Настройки</h2><div class="card"><strong>Имя ребёнка</strong><div class="row" style="margin:10px 0 16px;gap:8px"><input id="pname" class="inp" type="text" maxlength="20" value="${esc(state.name)}" style="flex:1"><button class="secondary" onclick="saveName()">Сохранить</button></div><strong>Возраст ребёнка</strong><div class="seg" style="margin:10px 0 16px"><button class="${state.age==="3-5"?"on":""}" onclick="setAge('3-5')">3–5 лет</button><button class="${state.age==="6-10"?"on":""}" onclick="setAge('6-10')">6–10 лет</button></div><p class="small" style="margin:0 0 16px">3–5 лет: уроки по 5 слов. 6–10 лет: уроки по 8 слов и больше вариантов ответа.</p>${confirmReset?`<p class="small"><strong>Удалить звёзды, изученные слова и историю занятий на этом устройстве?</strong></p><div class="row"><button class="danger" onclick="doReset()">Да, сбросить</button><button class="secondary" onclick="askReset(false)">Отмена</button></div>`:`<button class="secondary" onclick="askReset(true)">Сбросить прогресс</button>`}</div>`;
+}
+function voiceHTML(){
+ const s=state.settings,en=sortedVoices("en"),ru=sortedVoices("ru");
+ const opts=(list,saved,lang)=>{const cur=pickVoice(lang,saved);return list.map(v=>`<option value="${esc(v.name)}"${cur&&cur.name===v.name?" selected":""}>${esc(v.name)} (${esc(v.lang)})</option>`).join("")};
+ return `<strong>Английские слова</strong><div style="margin:10px 0 16px">${en.length?`<select class="sel" onchange="setSetting('enVoice',this.value)">${opts(en,s.enVoice,"en")}</select>`:'<p class="small" style="margin:0">Английские голоса в системе не найдены.</p>'}</div><strong>Русский перевод</strong><div class="seg" style="margin:10px 0"><button class="${s.ruOn?"on":""}" onclick="setSetting('ruOn',true)">Читать вслух</button><button class="${!s.ruOn?"on":""}" onclick="setSetting('ruOn',false)">Не читать</button></div>${s.ruOn?(ru.length?`<select class="sel" onchange="setSetting('ruVoice',this.value)">${opts(ru,s.ruVoice,"ru")}</select>`:'<p class="small">Русский голос в системе не найден — перевод читаться не будет. Голоса добавляются в настройках операционной системы.</p>'):""}<p class="small" style="margin:12px 0">Если голос звучит плохо, выберите другой из списка. Самые естественные голоса обычно есть в браузере Microsoft Edge (Natural).</p><button class="listen" style="margin:0" onclick="testVoice()">🔊 Проверить: Cat — Кошка</button>`;
+}
+function setSetting(k,v){state.settings[k]=v;save();render(false)}
+if(canSpeak())speechSynthesis.onvoiceschanged=()=>{if(page==="parents")render(false)};
+function saveName(){const v=$("#pname").value.trim().slice(0,20);if(!v)return;state.name=v;save();render(false)}
+function setAge(a){if(!AGES.includes(a)||a===state.age)return;state.age=a;state.years=null;lessonWords=[];resetQuizState();save();render(false)}
+function askReset(v){confirmReset=v;render(false)}
+function doReset(){const keep={age:state.age,name:state.name,years:state.years,settings:state.settings};state=freshState();Object.assign(state,keep);lessonWords=[];reviewMode=false;topicId="animals";wordIndex=0;resetQuizState();confirmReset=false;save();render(false)}
+
+$("#nav").addEventListener("click",e=>{const b=e.target.closest("button[data-page]");if(b)setPage(b.dataset.page)});
+if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+render();
+</script>
+</body>
+</html>
